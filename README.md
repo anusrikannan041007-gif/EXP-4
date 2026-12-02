@@ -73,11 +73,10 @@ All rectifier outputs contain a considerable amount of ripple in addition to the
 Build each rectifier in Proteus, with and without the capacitor filter. Use the virtual oscilloscope to display the input (secondary) and output waveforms together, and paste the screenshots below.
 
 ### Half wave rectifier with filter – waveform
+<img width="937" height="490" alt="Screenshot 2026-12-02 194311" src="https://github.com/user-attachments/assets/63f04731-4550-4a8d-90b9-1baff39ec2ce" />
 
-*[ Paste the Proteus half wave rectifier without filter waveform screenshot here ]*
-
-### Full wave bridge rectifier with filter – waveform
-
+### Full wave bridge rectifier with filter - waveform
+<img width="936" height="487" alt="Screenshot 2026-12-02 194340" src="https://github.com/user-attachments/assets/5ca7be68-5d5e-4922-97ac-9cfd872abadc" />
 
 ## FORMULAE
 
